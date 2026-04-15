@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso Unidad 1 - Sistemas y Software</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold text-indigo-600">Unidad 1: Conceptos Fundamentales</h1>
+            <ul class="hidden md:flex space-x-6 text-sm font-medium">
+                <li><a href="#datos" class="hover:text-indigo-500">Datos e Información</a></li>
+                <li><a href="#si" class="hover:text-indigo-500">Sistemas</a></li>
+                <li><a href="#software" class="hover:text-indigo-500">Software</a></li>
+                <li><a href="#metodologias" class="hover:text-indigo-500">Metodologías</a></li>
+                <li><a href="#agil" class="hover:text-indigo-500 text-indigo-600">12 Principios</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="gradient-bg text-white py-20 px-6 text-center">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Preparación para el Parcial</h2>
+        <p class="text-indigo-200 text-lg max-w-2xl mx-auto">Resumen detallado de la arquitectura de la información y procesos de desarrollo de software.</p>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 space-y-24">
+
+        <section id="datos" class="space-y-8">
+            <h3 class="text-3xl font-bold border-l-4 border-indigo-600 pl-4">1. Datos e Información</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border card-hover">
+                    <h4 class="text-xl font-bold text-indigo-600 mb-2">Dato vs. Información</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><strong>Dato:</strong> Representación simbólica (números, letras) sin contexto. Es la materia prima.</li>
+                        <li><strong>Información:</strong> Conjunto de datos procesados que poseen un significado y utilidad para la toma de decisiones.</li>
+                    </ul>
+                </div>
+                <div class="bg-indigo-50 p-6 rounded-xl shadow-sm border border-indigo-100">
+                    <h4 class="text-xl font-bold text-indigo-700 mb-2">Atributos de la Información</h4>
+                    <div class="grid grid-cols-2 gap-2 text-sm">
+                        <span class="bg-white p-2 rounded shadow-sm">Exactitud</span>
+                        <span class="bg-white p-2 rounded shadow-sm">Oportunidad</span>
+                        <span class="bg-white p-2 rounded shadow-sm">Relevancia</span>
+                        <span class="bg-white p-2 rounded shadow-sm">Integridad</span>
+                        <span class="bg-white p-2 rounded shadow-sm">Accesibilidad</span>
+                        <span class="bg-white p-2 rounded shadow-sm">Puntualidad</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="si" class="space-y-8 bg-gray-100 -mx-6 px-6 py-12 rounded-3xl">
+            <h3 class="text-3xl font-bold border-l-4 border-indigo-600 pl-4">2. Sistemas de Información (SI)</h3>
+            <p class="text-gray-600">Conjunto de componentes interrelacionados que recolectan, procesan, almacenan y distribuyen información.</p>
+            <div class="grid md:grid-cols-4 gap-4 text-center">
+                <div class="bg-white p-4 rounded-lg shadow"><strong>Personas</strong> (Usuarios/Expertos)</div>
+                <div class="bg-white p-4 rounded-lg shadow"><strong>Hardware</strong> (Equipos físicos)</div>
+                <div class="bg-white p-4 rounded-lg shadow"><strong>Software</strong> (Programas/Lógica)</div>
+                <div class="bg-white p-4 rounded-lg shadow"><strong>Datos</strong> (Recursos de info)</div>
+            </div>
+        </section>
+
+        <section id="software" class="space-y-8">
+            <h3 class="text-3xl font-bold border-l-4 border-indigo-600 pl-4">3. Software y su Proceso</h3>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+                <h4 class="text-2xl font-semibold mb-4">Relación SI y SW</h4>
+                <p class="mb-6">El <strong>Software</strong> es el componente intangible del SI que permite automatizar el procesamiento de los datos. No existe un SI moderno sin SW, pero el SW por sí solo no es un SI (faltarían las personas y los procesos).</p>
+                
+                <h4 class="text-xl font-bold text-indigo-600 mb-4">Actividades del Proceso de Desarrollo</h4>
+                <ol class="list-decimal list-inside space-y-2 text-gray-700 ml-4">
+                    <li><strong>Especificación:</strong> Definir qué debe hacer el sistema.</li>
+                    <li><strong>Diseño e Implementación:</strong> Organizar el sistema y programarlo.</li>
+                    <li><strong>Validación:</strong> Verificar que cumple con los requerimientos del cliente.</li>
+                    <li><strong>Evolución:</strong> Cambiar el sistema según las nuevas necesidades.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="metodologias" class="space-y-8">
+            <h3 class="text-3xl font-bold border-l-4 border-indigo-600 pl-4">4. Modelos de Desarrollo</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse bg-white shadow-md rounded-lg overflow-hidden">
+                    <thead class="bg-indigo-600 text-white">
+                        <tr>
+                            <th class="p-4">Metodología</th>
+                            <th class="p-4">Modelos Comunes</th>
+                            <th class="p-4">Características</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="border-b">
+                            <td class="p-4 font-bold">Tradicionales (Plan-driven)</td>
+                            <td class="p-4">Cascada (Waterfall), V-Model</td>
+                            <td class="p-4">Rígidos, documentación extensiva, fases secuenciales.</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="p-4 font-bold text-green-600">Ágiles</td>
+                            <td class="p-4">Scrum, Kanban, XP, Incremental</td>
+                            <td class="p-4">Flexibles, entregas rápidas, centrados en el cambio y el cliente.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="agil" class="space-y-8 bg-indigo-900 text-white -mx-6 px-6 py-16">
+            <div class="text-center">
+                <h3 class="text-4xl font-bold mb-4">Los 12 Principios Ágiles</h3>
+                <p class="text-indigo-300">El manifiesto que cambió el desarrollo de software.</p>
+            </div>
+            <div id="principios-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-500 py-10 text-center text-sm">
+        <p>Material de estudio - Unidad 1 - 2026</p>
+    </footer>
+
+    <script>
+        const principios = [
+            "Satisfacción del cliente mediante entregas tempranas y continuas.",
+            "Aceptar que los requisitos cambien, incluso en etapas tardías.",
+            "Entregar software funcional frecuentemente (semanas o meses).",
+            "Trabajo conjunto diario entre responsables de negocio y desarrolladores.",
+            "Construir proyectos en torno a individuos motivados y darles apoyo.",
+            "El diálogo cara a cara es el método más eficiente de comunicación.",
+            "El software funcional es la medida principal de progreso.",
+            "Promover el desarrollo sostenible; ritmo constante indefinidamente.",
+            "Atención continua a la excelencia técnica y al buen diseño.",
+            "La simplicidad (el arte de maximizar el trabajo no realizado) es esencial.",
+            "Las mejores arquitecturas emergen de equipos auto-organizados.",
+            "Reflexión grupal periódica para ajustar y mejorar la eficiencia."
+        ];
+
+        const container = document.getElementById('principios-container');
+
+        principios.forEach((texto, i) => {
+            const card = document.createElement('div');
+            card.className = "bg-indigo-800 p-6 rounded-lg border border-indigo-700 hover:bg-indigo-700 transition cursor-default";
+            card.innerHTML = `
+                <span class="text-indigo-400 font-bold text-xl mb-2 block">#${i + 1}</span>
+                <p class="text-sm leading-relaxed">${texto}</p>
+            `;
+            container.appendChild(card);
+        });
+    </script>
+</body>
+</html>
